@@ -4,13 +4,15 @@ public class base {
         System.out.println("Hello, " +  x);
     }
 
-    public static void prob(int a, int b){
+    // addition function
+    public static void Add(int a, int b){
         int sum = a + b;
         System.out.println(sum);
     }
+    // main class
     public static void main(String[] args) {
         greet("Sushant");
 
-        prob(10,30);
+        Add(10,30);
     }
 }
